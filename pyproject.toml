@@ -1,0 +1,13 @@
+[project]
+name = "resume-analyzer"
+version = "0.1.0"
+description = "An AI-powered resume analyzer built with Streamlit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit",
+    "PyPDF2",
+    "openai",
+    "groq",
+    "python-dotenv",
+]
